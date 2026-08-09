@@ -5,7 +5,7 @@ Web Reconnaissance is the foundational phase of any comprehensive security asses
 
 ---
 
-!(<Pasted image 20260808070911.png>)
+![](<Pasted image 20260808070911.png>)
 ## Core Objectives
 * **Identify Assets:** Map out all publicly exposed components, including subdomains, IP ranges, technologies (Tech Stack), and web pages.
 * **Discover Hidden Information:** Uncover accidentally exposed data such as backup files, configuration leaks, exposed API endpoints, or internal documentation.
