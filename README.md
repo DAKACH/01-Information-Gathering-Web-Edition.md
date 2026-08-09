@@ -501,7 +501,7 @@ A **DNS Zone Transfer** is an administrative mechanism designed to replicate an 
 
 ## 2. The 5-Step AXFR Workflow
 
-![[Pasted image 20260808135009.png]]
+![image2](<Pasted image 20260808135009.png>)
 
 1. **AXFR Request:** The secondary name server issues a request with query type `AXFR` (Full Zone Transfer).
 2. **SOA Record Transfer:** The primary server responds with its **Start of Authority (SOA)** record containing the serial number to verify if the secondary zone is out of date.
@@ -595,7 +595,7 @@ Modern web servers (e.g., Apache, Nginx, IIS) are designed to host multiple webs
 
 Web servers inspect the **`Host:` HTTP Header** included in every HTTP/1.1+ request sent by a browser to determine which site content to serve from its `DocumentRoot`.
 
-![[Pasted image 20260808164116.png]]
+![image4](<Pasted image 20260808164116.png>)
 
 ### Example Apache Configuration
 
