@@ -151,7 +151,7 @@ When a device requests an unmapped IP address, the DNS lookup follows a recursiv
 3. **TLD Name Server:** Directs the resolver to the specific domain's Authoritative Name Server.
 4. **Authoritative Name Server:** Holds the actual DNS Zone File and returns the precise IP address back to the Resolver, which caches it and serves it to the client.
 
-![[Pasted image 20260808082347.png]]
+![image2](<Pasted image 20260808082347.png>)
 
 ---
 
